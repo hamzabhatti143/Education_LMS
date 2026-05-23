@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /s /b \"D:\\\\edu-lms-ssystem\\\\frontend\\\\src\")",
+      "Bash(node -e ' *)",
+      "PowerShell(netstat *)",
+      "Bash(Get-Content \"C:\\\\Users\\\\HAMZAB~1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--edu-lms-ssystem\\\\bcf784e3-67ee-46e9-be6c-4a55d0f9c67f\\\\tasks\\\\bz5c5n01m.output\")",
+      "Bash(Select-Object -Last 30)",
+      "Bash(pip install *)",
+      "Bash(Move-Item \"D:\\\\edu-lms-ssystem\\\\frontend\\\\src\\\\app\\\\teacher\\\\login\\\\page.tsx\" \"D:\\\\edu-lms-ssystem\\\\frontend\\\\src\\\\app\\\\\\(auth\\)\\\\teacher-login\\\\page.tsx\")",
+      "Bash(Remove-Item -Recurse \"D:\\\\edu-lms-ssystem\\\\frontend\\\\src\\\\app\\\\teacher\\\\login\")",
+      "Bash(python reset_db.py)",
+      "Bash(python check_content.py)",
+      "Bash(Get-ChildItem -Path \"D:\\\\edu-lms-ssystem\\\\backend\\\\app\\\\models\" -File -Recurse)",
+      "Bash(Select-Object -ExpandProperty FullName)"
+    ]
+  }
+}

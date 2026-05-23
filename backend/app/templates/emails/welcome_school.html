@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to EduPlatform</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f4f6f9;font-family:Arial,Helvetica,sans-serif;">
+
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f4f6f9;padding:40px 0;">
+    <tr>
+      <td align="center">
+        <table width="600" cellpadding="0" cellspacing="0" border="0" style="background-color:#ffffff;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.08);">
+
+          <!-- Header -->
+          <tr>
+            <td style="background-color:#1a73e8;padding:32px 40px;text-align:center;">
+              <h1 style="margin:0;color:#ffffff;font-size:24px;font-weight:700;letter-spacing:0.5px;">EduPlatform</h1>
+              <p style="margin:6px 0 0;color:#d2e3fc;font-size:13px;">Learning Management System</p>
+            </td>
+          </tr>
+
+          <!-- Welcome Banner -->
+          <tr>
+            <td style="background-color:#e8f5e9;padding:20px 40px;text-align:center;">
+              <p style="margin:0;font-size:18px;font-weight:700;color:#2e7d32;">
+                &#127881;&nbsp; Welcome aboard, {{ school_name }}!
+              </p>
+            </td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="padding:36px 40px 28px;">
+              <p style="margin:0 0 16px;font-size:16px;color:#1f1f1f;">Dear Administrator,</p>
+              <p style="margin:0 0 16px;font-size:15px;color:#444444;line-height:1.6;">
+                Congratulations! <strong>{{ school_name }}</strong> has been successfully registered on <strong>EduPlatform</strong>.
+                Your institution is now ready to deliver AI-powered learning to your students.
+              </p>
+              <p style="margin:0 0 28px;font-size:15px;color:#444444;line-height:1.6;">
+                Below is your unique School Join Code. Share this with your teachers so they can register and join your school.
+              </p>
+
+              <!-- School Code Box -->
+              <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:32px;">
+                <tr>
+                  <td style="background-color:#e8f0fe;border:2px dashed #1a73e8;border-radius:8px;padding:28px;text-align:center;">
+                    <p style="margin:0 0 6px;font-size:12px;font-weight:700;color:#1a73e8;text-transform:uppercase;letter-spacing:1px;">Your School Join Code</p>
+                    <p style="margin:0;font-size:36px;font-weight:800;color:#1a1a1a;letter-spacing:6px;font-family:'Courier New',Courier,monospace;">
+                      {{ school_code }}
+                    </p>
+                    <p style="margin:8px 0 0;font-size:12px;color:#888888;">Share this code with teachers during registration</p>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Next Steps -->
+              <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#f8f9fa;border-radius:6px;margin-bottom:28px;">
+                <tr>
+                  <td style="padding:20px 24px;">
+                    <p style="margin:0 0 12px;font-size:13px;font-weight:700;color:#1a73e8;text-transform:uppercase;letter-spacing:0.5px;">Next Steps</p>
+
+                    <!-- Step 1 -->
+                    <table cellpadding="0" cellspacing="0" border="0" style="margin-bottom:12px;">
+                      <tr>
+                        <td style="vertical-align:top;padding-right:12px;">
+                          <div style="background-color:#1a73e8;color:#ffffff;border-radius:50%;width:22px;height:22px;text-align:center;font-size:12px;font-weight:700;line-height:22px;">1</div>
+                        </td>
+                        <td style="vertical-align:top;">
+                          <p style="margin:0;font-size:14px;color:#444444;line-height:1.5;padding-top:2px;">
+                            <strong>Log in</strong> to your admin dashboard and complete your school profile
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+
+                    <!-- Step 2 -->
+                    <table cellpadding="0" cellspacing="0" border="0" style="margin-bottom:12px;">
+                      <tr>
+                        <td style="vertical-align:top;padding-right:12px;">
+                          <div style="background-color:#1a73e8;color:#ffffff;border-radius:50%;width:22px;height:22px;text-align:center;font-size:12px;font-weight:700;line-height:22px;">2</div>
+                        </td>
+                        <td style="vertical-align:top;">
+                          <p style="margin:0;font-size:14px;color:#444444;line-height:1.5;padding-top:2px;">
+                            <strong>Share the join code</strong> with your teachers so they can register
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+
+                    <!-- Step 3 -->
+                    <table cellpadding="0" cellspacing="0" border="0" style="margin-bottom:12px;">
+                      <tr>
+                        <td style="vertical-align:top;padding-right:12px;">
+                          <div style="background-color:#1a73e8;color:#ffffff;border-radius:50%;width:22px;height:22px;text-align:center;font-size:12px;font-weight:700;line-height:22px;">3</div>
+                        </td>
+                        <td style="vertical-align:top;">
+                          <p style="margin:0;font-size:14px;color:#444444;line-height:1.5;padding-top:2px;">
+                            <strong>Approve teachers</strong> from your dashboard once they register
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+
+                    <!-- Step 4 -->
+                    <table cellpadding="0" cellspacing="0" border="0">
+                      <tr>
+                        <td style="vertical-align:top;padding-right:12px;">
+                          <div style="background-color:#1a73e8;color:#ffffff;border-radius:50%;width:22px;height:22px;text-align:center;font-size:12px;font-weight:700;line-height:22px;">4</div>
+                        </td>
+                        <td style="vertical-align:top;">
+                          <p style="margin:0;font-size:14px;color:#444444;line-height:1.5;padding-top:2px;">
+                            <strong>Add students</strong> via Excel bulk upload and start learning!
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+
+                  </td>
+                </tr>
+              </table>
+
+              <!-- CTA -->
+              <table cellpadding="0" cellspacing="0" border="0" style="margin-bottom:8px;">
+                <tr>
+                  <td style="background-color:#1a73e8;border-radius:6px;padding:14px 28px;text-align:center;">
+                    <a href="{{ login_url if login_url is defined else '#' }}" style="color:#ffffff;text-decoration:none;font-size:15px;font-weight:600;">
+                      Go to Admin Dashboard &rarr;
+                    </a>
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background-color:#f8f9fa;padding:24px 40px;border-top:1px solid #e8eaed;text-align:center;">
+              <p style="margin:0 0 4px;font-size:13px;color:#777777;">Welcome to the <strong>EduPlatform</strong> family.</p>
+              <p style="margin:0;font-size:12px;color:#999999;">If you did not register this school, please contact support immediately.</p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

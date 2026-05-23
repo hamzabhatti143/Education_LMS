@@ -1,0 +1,32 @@
+# Virtual environment — Docker builds its own via uv
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local secrets — inject as env vars at runtime
+.env
+*.env
+
+# Runtime data — mounted as volumes in production
+uploads/
+chroma_db/
+eduplatform.db
+
+# Local SQLite dev database
+*.db
+*.sqlite3
+
+# Test / CI artefacts
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
